@@ -1,7 +1,9 @@
 # SEFA — Semantic Embedding Feature Augmentation
 
-Reference implementation of the SEFA method from *\<MANUSCRIPT TITLE\>*
-(\<JOURNAL\>, 2026).
+Reference implementation of the SEFA method from SEFA: Semantic Embedding-Based Feature Augmentation of Biomedical
+Language-Model Embeddings Improves Interpretable Metabolomic Prediction of
+Lung Cancer
+Biomedicines, 2026).
 
 SEFA augments a targeted plasma metabolomics panel with language-model
 embeddings of metabolite text descriptions. Each metabolite's description is
